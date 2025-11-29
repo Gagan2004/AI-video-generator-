@@ -45,7 +45,35 @@ git clone https://github.com/your-username/pexels-media-downloader.git
 cd pexels-media-downloader
 ```
 
-**b. Install Dependencies**
+**b. Create and Activate Virtual Environment**
+
+It is recommended to use a virtual environment to manage dependencies.
+
+Using venv (standard Python):
+```bash
+# Create virtual environment
+python -m venv venv
+
+# Activate on Windows
+venv\Scripts\activate
+
+# Activate on macOS/Linux
+source venv/bin/activate
+```
+
+Using uv (faster):
+```bash
+# Create virtual environment
+uv venv
+
+# Activate on Windows
+.venv\Scripts\activate
+
+# Activate on macOS/Linux
+source .venv/bin/activate
+```
+
+**c. Install Dependencies**
 
 Install the required Python packages using the `requirements.txt` file.
 
@@ -59,7 +87,7 @@ Using uv (recommended):
 uv pip install -r requirements.txt
 ```
 
-**c. Configure Environment Variables**
+**d. Configure Environment Variables**
 
 You'll need API keys for the Pexels and Gemini services.
 

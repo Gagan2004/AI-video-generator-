@@ -1,4 +1,4 @@
 @echo off
-call kosa\Scripts\activate
-python desktop_app.py
+REM Use the python executable directly from the virtual environment
+"%~dp0venv\Scripts\python.exe" "%~dp0desktop_app.py"
 pause
