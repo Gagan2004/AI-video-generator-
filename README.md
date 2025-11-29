@@ -41,8 +41,8 @@ Follow these instructions to set up and run the project on your local machine.
 **a. Clone the Repository**
 
 ```bash
-git clone https://github.com/your-username/pexels-media-downloader.git
-cd pexels-media-downloader
+git clone https://github.com/Gagan2004/AI-video-generator-.git
+
 ```
 
 **b. Create and Activate Virtual Environment**
